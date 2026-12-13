@@ -1,0 +1,8 @@
+numpy
+pandas
+matplotlib
+scipy
+wfdb
+h5py
+torch
+huggingface_hub

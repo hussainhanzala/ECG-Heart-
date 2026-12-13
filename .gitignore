@@ -1,0 +1,10 @@
+# raw data never goes in git
+data/
+*.hdf5
+*.zip
+*.dat
+*.hea
+__pycache__/
+.ipynb_checkpoints/
+*.pt
+*.ckpt
